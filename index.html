@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sangeet Sargam</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png" type="image/x-icon">
+</head>
+  
+<body>
+
+    <header>
+        <img src="logo1.png" class="logo" alt="" width="170px" height="100%">
+        <input type="text" class="search_box" name="" id="" placeholder="Search for your favourite song">
+        <h2>Premium</h2>
+        <h2>Home</h2>
+        <h2>Contact Us</h2>
+
+        <div>
+            <img src="icons8-life-cycle.gif" alt="" class="profile" width="50px" height="50px" style="border-radius: 50%;"
+                onclick="register()" >
+        </div>
+
+    </header>
+    <hr>
+
+        <br>
+
+        <div id="main">
+            <div id="left">
+                <div style="display: flex; align-items: center; justify-content: space-between; font-size: 16px; padding: 12px;">
+                    <p>Your Library</p>
+                    <p>+</p>
+                </div>
+
+                <div style="padding: 10px; background-color:rgb(34, 60, 77); border: 1px solid black; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px;">
+                    <h2>Create your first playlist</h2>
+                    <h3>It's easy, we'll help you</h3>
+                    <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+                </div>
+
+                <div style="padding: 10px;background-color:rgb(34, 60, 77); border: 1px solid black; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px; border-radius: 20px;">
+                    <h2>Create your first playlist</h2>
+                    <h3>It's easy, we'll help you</h3>
+                    <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+                </div>
+
+
+                <div style="padding: 10px; background-color:rgb(34, 60, 77); border: 1px solid black; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px;">
+                    <h2>Create your first playlist</h2>
+                    <h3>It's easy, we'll help you</h3>
+                    <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+                </div>
+
+                <div style="padding: 10px;background-color:rgb(34, 60, 77); border: 1px solid black; display: flex; align-items: flex-start; flex-direction: column; row-gap: 10px; color: white; border-radius: 20px;">
+                    <h2>Create your first playlist</h2>
+                    <h3>It's easy, we'll help you</h3>
+                    <button style="background-color: white; color: black; font-size: 16px; border-radius: 20px; width: fit-content; padding: 10px; border: none;">Create Playlist</button>
+                </div>
+
+            </div>
+
+
+            <div id="right">
+                <h1 style="text-align: center;">Trending Songs</h1>
+
+                <div id="list1">
+                    <div class="song">
+                        <img src="neeler gagan.jpg" alt="neel gagan">
+                        <p>Neel Gagan Ke Tale</p>
+                        <p>Mahendra Kapoor</p>
+                        <audio src="neelgagan.mp3" class="song1"></audio>
+                        <button onclick="playMusic('song1', 'Neel Gagan Ke Tale')"><img src="play-button.png" width="50" class="song1" ></button>
+                    </div>
+
+                    <div class="song">
+                        <img src="saiyarasong.jpeg" alt="">
+                        <p>Saiyaara Tu To Badla Nenhi</p>
+                        <p>Shreya Ghoshal </p>
+                        <audio src="saiyaara.mp3" class="song2"></audio>
+                        <button onclick="playMusic('song2', 'Saiyaara Tu To Badla Nenhi')"><img src="play-button.png" width="50" class="song2"></button>
+                    </div>
+
+                    <div class="song">
+                        <img src="mubarak.jpeg" alt="">
+                        <p>Mere Dil Mubarak</p>
+                        <p>Arijit Singh</p>
+                        <audio src="Mere Dil Mubaraki.mp3" class="song3"></audio>
+                        <button onclick="playMusic('song3', 'Mere Dil Mubarak')"><img src="play-button.png" width="50" class="song3" ></button>
+                    </div>
+
+                    <div class="song">
+                        <img src="Mu-To-Deewana.jpg" alt="">
+                        <p>Dekhu Thibi Tote</p>
+                        <p>Diptirekha Padhi</p>
+                        <audio src="dekhuthibi tote.mp3" class="song4"></audio>
+                        <button onclick="playMusic('song4', 'Dekhu Thibi Tote')"><img src="play-button.png" width="50" class="song4"></button>
+                    </div>
+
+
+                    <div class="song">
+                        <img src="agar_tum_miljao.jpg" alt="">
+                        <p>Agar Tum Mil Jao</p>
+                        <p>Shreya Ghoshal</p>
+                        <audio src="agar tum mil jao.mp3" class="song5"></audio>
+                        <button onclick="playMusic('song5', 'Agar Tum Mil Jao')"><img src="play-button.png" width="50" class="song5" ></button>
+                    </div>
+                  
+                    
+                </div>
+
+                <div id="list1">
+                    <div class="song">
+                        <img src="battein.jpg" alt="">
+                        <p>Battein Dil Ki</p>
+                        <p>Alka Yagnik</p>
+                        <audio src="Battein Dil ki.mp3" class="song6"></audio>
+                        <button onclick="playMusic('song6', 'Battein Dil Ki')"><img src="play-button.png" width="50" class="song6"></button>
+                    </div>
+
+                    <div class="song">
+                        <img src="ie rate ie bate song.jpg" alt="">
+                        <p>Ie Ratien Ie Battein</p>
+                        <p>Kishore Kumar</p>
+                        <audio src="ie rattein ie battein.mp3" class="song7"></audio>
+                        <button onclick="playMusic('song7', 'Ie Ratien Ie Battein')"><img src="play-button.png" width="50" class="song7"></button>
+                    </div>
+                    <div class="song">
+                        <img src="tadpaomujhe.jpeg" alt="">
+                        <p>Tadpao Mujhe</p>
+                        <p>Lata Mangeshkar</p>
+                        <audio src="tadpao Mujhe.mp3" class="song8"></audio>
+                        <button onclick="playMusic('song8', 'Tadpao Mujhe')"><img src="play-button.png" width="50" class="song8"></button>
+                    </div>
+
+                    <div class="song">
+                        <img src="Hawa Ki Jhunke.jpeg" alt="">
+                        <p>Tum Bin</p>
+                        <p>Monali Thakur</p>
+                        <audio src="Hawa ki jhunke.mp3" class="song9"></audio>
+                        <button onclick="playMusic('song9', 'h Hawa Ki Jhunke.mp3')"><img src="play-button.png" width="50" class="song9"></button>
+                    </div>
+                    <div class="song">
+                        <img src="tumbin.jpeg" alt="">
+                        <p>Tum Bin</p>
+                        <p>Anuradha Paudwala</p>
+                        <audio src="Tum bin.mp3" class="song10"></audio>
+                        <button onclick="playMusic('song9', 'Tum Bin')"><img src="play-button.png" width="50" class="song10"></button>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+
+        <div id="player">
+            <p id="sname">Your song name appears here</p>
+            <button onclick="pauseMusic()"><img src="play-button.png" width="50" class="song1" id="player-btn"></button>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
